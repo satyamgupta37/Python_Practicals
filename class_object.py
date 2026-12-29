@@ -20,8 +20,8 @@ print(car1.brand) #mercedes
 
 #Using init function
 class Student:
-    def __init__(self , fullname):
-        self.name = fullname
+    def __init__(self,name):
+        self.name = name
         print("adding new student in Database..")
 
 s1 = Student("Karan")
