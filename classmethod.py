@@ -7,6 +7,6 @@ class Person:
 
 p1 = Person()
 p1.changeName("rahul kumar")
-print(p1.name)
-print(Person.name)
+print(p1.name) #rahul kumar
+print(Person.name) #rahul kumar
 
