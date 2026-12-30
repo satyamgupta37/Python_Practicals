@@ -18,5 +18,6 @@ class ToyotaCar(Car):
         super().start() #car started..
 
 car1 = ToyotaCar("fortuner", "diesel")
+
 print(car1.type) #diesel
 
